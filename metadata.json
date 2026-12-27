@@ -1,0 +1,6 @@
+{
+  "name": "Kasflow",
+  "description": "Dashboard laporan keuangan dinamis yang simpel, ramah pemula, dan realtime untuk memantau pengeluaran bulanan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

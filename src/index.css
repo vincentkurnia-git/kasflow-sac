@@ -1,0 +1,113 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-display: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --font-body: 'DM Sans', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --kf-page-bg: #F6F8FA;
+    --kf-page-bg-dark: #0D131A;
+  }
+
+  /* Palette: Biru Laut (Ocean) */
+  :root[data-palette="ocean"] {
+    --kf-page-bg: #F5F8FC;
+    --kf-page-bg-dark: #0B121D;
+    --color-teal-50: #eff6ff;
+    --color-teal-100: #dbeafe;
+    --color-teal-200: #bfdbfe;
+    --color-teal-300: #93c5fd;
+    --color-teal-400: #60a5fa;
+    --color-teal-500: #3b82f6;
+    --color-teal-600: #2563eb;
+    --color-teal-700: #1d4ed8;
+    --color-teal-800: #1e40af;
+    --color-teal-900: #1e3a8a;
+    --color-teal-950: #172554;
+  }
+
+  /* Palette: Hijau Sage (Sage) */
+  :root[data-palette="sage"] {
+    --kf-page-bg: #F5F9F6;
+    --kf-page-bg-dark: #0C1511;
+    --color-teal-50: #ecfdf5;
+    --color-teal-100: #d1fae5;
+    --color-teal-200: #a7f3d0;
+    --color-teal-300: #6ee7b7;
+    --color-teal-400: #34d399;
+    --color-teal-500: #10b981;
+    --color-teal-600: #059669;
+    --color-teal-700: #047857;
+    --color-teal-800: #065f46;
+    --color-teal-900: #064e3b;
+    --color-teal-950: #022c22;
+  }
+
+  /* Palette: Ungu Lavender (Violet) */
+  :root[data-palette="violet"] {
+    --kf-page-bg: #F7F6FB;
+    --kf-page-bg-dark: #100E1B;
+    --color-teal-50: #f5f3ff;
+    --color-teal-100: #ede9fe;
+    --color-teal-200: #ddd6fe;
+    --color-teal-300: #c4b5fd;
+    --color-teal-400: #a78bfa;
+    --color-teal-500: #8b5cf6;
+    --color-teal-600: #7c3aed;
+    --color-teal-700: #6d28d9;
+    --color-teal-800: #5b21b6;
+    --color-teal-900: #4c1d95;
+    --color-teal-950: #2e1065;
+  }
+
+  /* Palette: Koral Hangat (Terracotta / Rose) */
+  :root[data-palette="terracotta"] {
+    --kf-page-bg: #FAF7F6;
+    --kf-page-bg-dark: #161013;
+    --color-teal-50: #fff1f2;
+    --color-teal-100: #ffe4e6;
+    --color-teal-200: #fecdd3;
+    --color-teal-300: #fda4af;
+    --color-teal-400: #fb7185;
+    --color-teal-500: #f43f5e;
+    --color-teal-600: #e11d48;
+    --color-teal-700: #be123c;
+    --color-teal-800: #9f1239;
+    --color-teal-900: #881337;
+    --color-teal-950: #4c0519;
+  }
+
+  html {
+    font-family: var(--font-body);
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .dark body {
+    letter-spacing: 0.008em;
+  }
+}
+
+.kasflow-page-bg {
+  background-color: var(--kf-page-bg);
+}
+
+.dark .kasflow-page-bg {
+  background-color: var(--kf-page-bg-dark);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
